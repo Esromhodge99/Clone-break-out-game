@@ -1,0 +1,23 @@
+{
+  "name": "overcovert-engine",
+  "version": "1.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "android:sync": "npm run build && cap sync android",
+    "test": "node tests/smoke.mjs && node tests/production.mjs",
+    "test:smoke": "node tests/smoke.mjs",
+    "test:production": "node tests/production.mjs"
+  },
+  "dependencies": {
+    "three": "^0.160.1",
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/android": "^6.2.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0",
+    "@capacitor/cli": "^6.2.0"
+  }
+}
